@@ -48,3 +48,6 @@ htmlcov/
 
 # Ruff
 .ruff_cache/
+
+# Private documents
+docs/INTERVIEW_PREP.md
